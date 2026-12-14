@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" fill="none">
+  <style>
+    .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace; }
+    .c { fill: #64748b; font-style: italic; }
+    .k { fill: #c084fc; }
+    .v { fill: #67e8f9; }
+    .p { fill: #e2e8f0; }
+    .s { fill: #86efac; }
+    .n { fill: #f9a8d4; }
+    .t { fill: #fcd34d; }
+    .x { fill: #94a3b8; }
+    .ln { fill: #3f4757; }
+    text { white-space: pre; }
+
+    .line { animation: type .45s cubic-bezier(.2,.8,.2,1) both; }
+    @keyframes type { from { opacity: 0; transform: translateX(-14px); } to { opacity: 1; transform: translateX(0); } }
+
+    .cursor { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+
+    .mm { animation: mm .4s ease-out both; }
+    @keyframes mm { from { opacity: 0; } to { opacity: 1; } }
+
+    .toast { animation: toast .6s cubic-bezier(.2,.8,.2,1) 2.6s both; }
+    @keyframes toast { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+
+    .bar { animation: fill 1.2s cubic-bezier(.4,0,.2,1) 2.7s both; transform-box: fill-box; transform-origin: left; }
+    @keyframes fill { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  </style>
+
+  <defs>
+    <clipPath id="win"><rect width="1200" height="620" rx="18"/></clipPath>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity=".7"/>
+      <stop offset=".5" stop-color="#ffffff" stop-opacity=".06"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity=".7"/>
+    </linearGradient>
+    <linearGradient id="hl" x1="0" x2="1">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="prog" x1="0" x2="1">
+      <stop offset="0" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="85%" cy="0%" r="60%">
+      <stop offset="0" stop-color="#7c3aed" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <g clip-path="url(#win)">
+    <rect width="1200" height="620" fill="#0b0b12"/>
+    <rect width="1200" height="620" fill="url(#glow)"/>
+
+    <!-- title bar -->
+    <rect width="1200" height="48" fill="#0f0f18"/>
+    <rect y="47" width="1200" height="1" fill="#1e1e2e"/>
+    <circle cx="28" cy="24" r="6.5" fill="#ff5f57"/>
+    <circle cx="50" cy="24" r="6.5" fill="#febc2e"/>
+    <circle cx="72" cy="24" r="6.5" fill="#28c840"/>
+    <g class="mono" font-size="13">
+      <rect x="104" y="10" width="150" height="38" rx="8" fill="#0b0b12"/>
+      <rect x="104" y="46" width="150" height="2" fill="#0b0b12"/>
+      <rect x="112" y="22" width="20" height="14" rx="3" fill="#3178c6"/>
+      <text x="122" y="33" text-anchor="middle" font-size="9" font-weight="700" fill="#fff">TS</text>
+      <text x="140" y="33" fill="#e2e8f0">hoka.ts</text>
+      <text x="236" y="33" fill="#64748b">×</text>
+      <text x="276" y="33" fill="#475569">README.md</text>
+      <text x="1176" y="30" text-anchor="end" fill="#475569">hoka — profile</text>
+    </g>
+
+    <!-- active line highlight (follows the "typing") -->
+    <rect x="0" y="71" width="900" height="30" fill="url(#hl)">
+      <animate attributeName="y" calcMode="discrete" begin=".2s" dur="2.08s" fill="freeze"
+        values="71;101;131;161;191;221;251;281;311;341;371;401;431;461;491;521"/>
+    </rect>
+
+    <!-- code -->
+    <g class="mono" font-size="18" xml:space="preserve">
+      <g class="ln" text-anchor="end" font-size="15">
+        <text x="60" y="92">1</text><text x="60" y="122">2</text><text x="60" y="152">3</text><text x="60" y="182">4</text>
+        <text x="60" y="212">5</text><text x="60" y="242">6</text><text x="60" y="272">7</text><text x="60" y="302">8</text>
+        <text x="60" y="332">9</text><text x="60" y="362">10</text><text x="60" y="392">11</text><text x="60" y="422">12</text>
+        <text x="60" y="452">13</text><text x="60" y="482">14</text><text x="60" y="512">15</text><text x="60" y="542">16</text>
+      </g>
+
+      <text class="line" style="animation-delay:.20s" x="88" y="92"><tspan class="c">/**</tspan></text>
+      <text class="line" style="animation-delay:.33s" x="88" y="122"><tspan class="c"> * @author  </tspan><tspan class="t" font-style="italic">Hoka</tspan></text>
+      <text class="line" style="animation-delay:.46s" x="88" y="152"><tspan class="c"> * @motto   Code propre, idées claires, projets solides.</tspan></text>
+      <text class="line" style="animation-delay:.59s" x="88" y="182"><tspan class="c"> */</tspan></text>
+      <text class="line" style="animation-delay:.72s" x="88" y="212"><tspan class="k">const</tspan> <tspan class="v">hoka</tspan> <tspan class="x">=</tspan> <tspan class="x">{</tspan></text>
+      <text class="line" style="animation-delay:.85s" x="88" y="242"><tspan class="p">  role</tspan><tspan class="x">:</tspan>      <tspan class="s">"Full-Stack Developer"</tspan><tspan class="x">,</tspan></text>
+      <text class="line" style="animation-delay:.98s" x="88" y="272"><tspan class="p">  heart</tspan><tspan class="x">:</tspan>     <tspan class="s">"Front-End"</tspan><tspan class="x">,</tspan></text>
+      <text class="line" style="animation-delay:1.11s" x="88" y="302"><tspan class="p">  front</tspan><tspan class="x">:</tspan>     <tspan class="x">[</tspan><tspan class="s">"TypeScript"</tspan><tspan class="x">, </tspan><tspan class="s">"React"</tspan><tspan class="x">, </tspan><tspan class="s">"HTML"</tspan><tspan class="x">, </tspan><tspan class="s">"CSS"</tspan><tspan class="x">],</tspan></text>
+      <text class="line" style="animation-delay:1.24s" x="88" y="332"><tspan class="p">  back</tspan><tspan class="x">:</tspan>      <tspan class="x">[</tspan><tspan class="s">"PHP"</tspan><tspan class="x">, </tspan><tspan class="s">"ASP.NET"</tspan><tspan class="x">, </tspan><tspan class="s">"Python"</tspan><tspan class="x">, </tspan><tspan class="s">"Lua"</tspan><tspan class="x">],</tspan></text>
+      <text class="line" style="animation-delay:1.37s" x="88" y="362"><tspan class="p">  data</tspan><tspan class="x">:</tspan>      <tspan class="x">[</tspan><tspan class="s">"MySQL"</tspan><tspan class="x">, </tspan><tspan class="s">"PostgreSQL"</tspan><tspan class="x">],</tspan></text>
+      <text class="line" style="animation-delay:1.50s" x="88" y="392"><tspan class="p">  mindset</tspan><tspan class="x">:</tspan>   <tspan class="x">[</tspan><tspan class="s">"simple"</tspan><tspan class="x">, </tspan><tspan class="s">"efficace"</tspan><tspan class="x">, </tspan><tspan class="s">"propre"</tspan><tspan class="x">],</tspan></text>
+      <text class="line" style="animation-delay:1.63s" x="88" y="422"><tspan class="p">  curiosity</tspan><tspan class="x">:</tspan> <tspan class="n">Infinity</tspan><tspan class="x">,</tspan></text>
+      <text class="line" style="animation-delay:1.76s" x="88" y="452"><tspan class="p">  openTo</tspan><tspan class="x">:</tspan>    <tspan class="x">[</tspan><tspan class="s">"projets"</tspan><tspan class="x">, </tspan><tspan class="s">"idées"</tspan><tspan class="x">, </tspan><tspan class="s">"collabs"</tspan><tspan class="x">],</tspan></text>
+      <text class="line" style="animation-delay:1.89s" x="88" y="482"><tspan class="x">}</tspan> <tspan class="k">as const satisfies</tspan> <tspan class="t">Developer</tspan><tspan class="x">;</tspan></text>
+      <text class="line" style="animation-delay:2.02s" x="88" y="542"><tspan class="k">export default</tspan> <tspan class="v">hoka</tspan><tspan class="x">;</tspan></text>
+    </g>
+    <rect class="cursor" x="290" y="526" width="2.5" height="22" fill="#22d3ee"/>
+
+    <!-- minimap -->
+    <g opacity=".55">
+      <rect x="1104" y="60" width="1" height="500" fill="#1e1e2e"/>
+      <g class="mm" style="animation-delay:.3s">
+        <rect x="1116" y="72" width="14" height="3" rx="1" fill="#64748b"/>
+        <rect x="1116" y="80" width="40" height="3" rx="1" fill="#64748b"/>
+        <rect x="1116" y="88" width="62" height="3" rx="1" fill="#64748b"/>
+        <rect x="1116" y="96" width="12" height="3" rx="1" fill="#64748b"/>
+        <rect x="1116" y="104" width="30" height="3" rx="1" fill="#c084fc"/>
+        <rect x="1122" y="112" width="44" height="3" rx="1" fill="#86efac"/>
+        <rect x="1122" y="120" width="30" height="3" rx="1" fill="#86efac"/>
+        <rect x="1122" y="128" width="58" height="3" rx="1" fill="#86efac"/>
+        <rect x="1122" y="136" width="54" height="3" rx="1" fill="#86efac"/>
+        <rect x="1122" y="144" width="40" height="3" rx="1" fill="#86efac"/>
+        <rect x="1122" y="152" width="52" height="3" rx="1" fill="#86efac"/>
+        <rect x="1122" y="160" width="26" height="3" rx="1" fill="#f9a8d4"/>
+        <rect x="1122" y="168" width="50" height="3" rx="1" fill="#86efac"/>
+        <rect x="1116" y="176" width="44" height="3" rx="1" fill="#c084fc"/>
+        <rect x="1116" y="192" width="30" height="3" rx="1" fill="#c084fc"/>
+      </g>
+      <rect x="1110" y="66" width="80" height="132" rx="3" fill="#ffffff" fill-opacity=".04"/>
+    </g>
+
+    <!-- build toast -->
+    <g class="toast">
+      <rect x="780" y="430" width="300" height="92" rx="12" fill="#11111b" stroke="#2a2a3c"/>
+      <circle cx="808" cy="458" r="10" fill="#10b981" fill-opacity=".15"/>
+      <path d="M803 458l3.5 3.5 7-7" stroke="#34d399" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="828" y="463" class="mono" font-size="14" fill="#e2e8f0">build passed</text>
+      <text x="1062" y="463" text-anchor="end" class="mono" font-size="12" fill="#64748b">0.42s</text>
+      <rect x="798" y="482" width="264" height="6" rx="3" fill="#1e1e2e"/>
+      <rect class="bar" x="798" y="482" width="264" height="6" rx="3" fill="url(#prog)"/>
+      <text x="798" y="508" class="mono" font-size="11" fill="#64748b">0 errors · 0 warnings · 100% vibes</text>
+    </g>
+
+    <!-- status bar -->
+    <rect y="584" width="1200" height="36" fill="#0f0f18"/>
+    <rect y="584" width="1200" height="1" fill="#1e1e2e"/>
+    <rect y="584" width="120" height="36" fill="#7c3aed"/>
+    <g class="mono" font-size="12">
+      <text x="60" y="607" text-anchor="middle" fill="#fff">⎇ main</text>
+      <text x="140" y="607" fill="#64748b">✓ 0 problems</text>
+      <text x="1176" y="607" text-anchor="end" fill="#64748b">Ln 16, Col 21   UTF-8   TypeScript React   ♥ Prettier</text>
+    </g>
+  </g>
+
+  <rect x=".75" y=".75" width="1198.5" height="618.5" rx="17.5" stroke="url(#edge)" stroke-width="1.5"/>
+</svg>
