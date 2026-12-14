@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="454" viewBox="0 0 1200 454" fill="none">
+  <style>
+    .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace; }
+    .sans { font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif; }
+    .pop { transform-box: fill-box; transform-origin: center; animation: pop .7s cubic-bezier(.2,1.4,.4,1) both; }
+    @keyframes pop { from { opacity: 0; transform: translateY(16px) scale(.9); } to { opacity: 1; transform: none; } }
+    .shine { animation: shine 5s ease-in-out 1.6s infinite; }
+    @keyframes shine { 0% { transform: translateX(-700px); } 45%,100% { transform: translateX(1500px); } }
+    .head { animation: fade .8s ease-out both; }
+    @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+  </style>
+  <defs>
+    <clipPath id="card"><rect width="1200" height="454" rx="22"/></clipPath>
+    <radialGradient id="tileglow" cx="50%" cy="0%" r="90%">
+      <stop offset="0" stop-color="currentColor" stop-opacity=".22"/>
+      <stop offset="1" stop-color="currentColor" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shinegrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity=".09"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity=".6"/>
+      <stop offset=".5" stop-color="#ffffff" stop-opacity=".06"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity=".6"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur stdDeviation="6"/></filter>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#fff" fill-opacity=".05"/></pattern>
+    <mask id="tilemask"><rect x="51.0" y="92" width="168" height="150" rx="16" fill="#fff"/><rect x="237.0" y="92" width="168" height="150" rx="16" fill="#fff"/><rect x="423.0" y="92" width="168" height="150" rx="16" fill="#fff"/><rect x="609.0" y="92" width="168" height="150" rx="16" fill="#fff"/><rect x="795.0" y="92" width="168" height="150" rx="16" fill="#fff"/><rect x="981.0" y="92" width="168" height="150" rx="16" fill="#fff"/><rect x="144.0" y="260" width="168" height="150" rx="16" fill="#fff"/><rect x="330.0" y="260" width="168" height="150" rx="16" fill="#fff"/><rect x="516.0" y="260" width="168" height="150" rx="16" fill="#fff"/><rect x="702.0" y="260" width="168" height="150" rx="16" fill="#fff"/><rect x="888.0" y="260" width="168" height="150" rx="16" fill="#fff"/></mask>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="454" fill="#07070c"/>
+    <rect width="1200" height="454" fill="url(#dots)"/>
+    <g class="head">
+      <text x="40" y="52" class="mono" font-size="20" fill="#e2e8f0"><tspan fill="#64748b">//</tspan> tech_stack<tspan fill="#a78bfa">.map</tspan><tspan fill="#94a3b8">(</tspan><tspan fill="#67e8f9">tool</tspan> <tspan fill="#c084fc">=&gt;</tspan> <tspan fill="#86efac">ship</tspan><tspan fill="#94a3b8">(</tspan><tspan fill="#67e8f9">tool</tspan><tspan fill="#94a3b8">))</tspan></text>
+      <circle cx="1092" cy="48" r="4" fill="#fbbf24"/><text x="1101" y="52" class="mono" font-size="12" fill="#94a3b8">script</text><circle cx="1024" cy="48" r="4" fill="#f472b6"/><text x="1033" y="52" class="mono" font-size="12" fill="#94a3b8">data</text><circle cx="956" cy="48" r="4" fill="#a78bfa"/><text x="965" y="52" class="mono" font-size="12" fill="#94a3b8">back</text><circle cx="880" cy="48" r="4" fill="#22d3ee"/><text x="889" y="52" class="mono" font-size="12" fill="#94a3b8">front</text>
+    </g>
+    
+    <g class="pop" style="animation-delay:0.25s">
+      <rect x="51.0" y="92" width="168" height="150" rx="16" fill="#0f0f18" stroke="#ffffff" stroke-opacity=".07"/>
+      <rect x="51.0" y="92" width="168" height="150" rx="16" fill="url(#tileglow)" fill-opacity="1" style="color:#E34F26"/>
+      <rect x="75.0" y="92" width="120" height="2" rx="1" fill="#ff8a65"/>
+      <rect x="75.0" y="92" width="120" height="10" fill="#ff8a65" opacity=".35" filter="url(#soft)"/>
+      <circle cx="135.0" cy="150" r="34" fill="#E34F26" fill-opacity=".14" stroke="#ff8a65" stroke-opacity=".35"/>
+      <text x="135.0" y="159.8" text-anchor="middle" class="mono" font-weight="800" font-size="28" fill="#ff8a65">&lt;/&gt;</text>
+      <text x="135.0" y="210" text-anchor="middle" class="sans" font-weight="600" font-size="15" fill="#e2e8f0">HTML</text>
+      <text x="135.0" y="229" text-anchor="middle" class="mono" font-size="10" letter-spacing="1.5" fill="#22d3ee" fill-opacity=".85">FRONT</text>
+    </g>
+    <g class="pop" style="animation-delay:0.32s">
+      <rect x="237.0" y="92" width="168" height="150" rx="16" fill="#0f0f18" stroke="#ffffff" stroke-opacity=".07"/>
+      <rect x="237.0" y="92" width="168" height="150" rx="16" fill="url(#tileglow)" fill-opacity="1" style="color:#1572B6"/>
+      <rect x="261.0" y="92" width="120" height="2" rx="1" fill="#5aa9ff"/>
+      <rect x="261.0" y="92" width="120" height="10" fill="#5aa9ff" opacity=".35" filter="url(#soft)"/>
+      <circle cx="321.0" cy="150" r="34" fill="#1572B6" fill-opacity=".14" stroke="#5aa9ff" stroke-opacity=".35"/>
+      <text x="321.0" y="159.8" text-anchor="middle" class="mono" font-weight="800" font-size="28" fill="#5aa9ff">{ }</text>
+      <text x="321.0" y="210" text-anchor="middle" class="sans" font-weight="600" font-size="15" fill="#e2e8f0">CSS</text>
+      <text x="321.0" y="229" text-anchor="middle" class="mono" font-size="10" letter-spacing="1.5" fill="#22d3ee" fill-opacity=".85">FRONT</text>
+    </g>
+    <g class="pop" style="animation-delay:0.39s">
+      <rect x="423.0" y="92" width="168" height="150" rx="16" fill="#0f0f18" stroke="#ffffff" stroke-opacity=".07"/>
+      <rect x="423.0" y="92" width="168" height="150" rx="16" fill="url(#tileglow)" fill-opacity="1" style="color:#F7DF1E"/>
+      <rect x="447.0" y="92" width="120" height="2" rx="1" fill="#f7df1e"/>
+      <rect x="447.0" y="92" width="120" height="10" fill="#f7df1e" opacity=".35" filter="url(#soft)"/>
+      <circle cx="507.0" cy="150" r="34" fill="#F7DF1E" fill-opacity=".14" stroke="#f7df1e" stroke-opacity=".35"/>
+      <text x="507.0" y="161.9" text-anchor="middle" class="mono" font-weight="800" font-size="34" fill="#f7df1e">JS</text>
+      <text x="507.0" y="210" text-anchor="middle" class="sans" font-weight="600" font-size="15" fill="#e2e8f0">JavaScript</text>
+      <text x="507.0" y="229" text-anchor="middle" class="mono" font-size="10" letter-spacing="1.5" fill="#22d3ee" fill-opacity=".85">FRONT</text>
+    </g>
+    <g class="pop" style="animation-delay:0.46s">
+      <rect x="609.0" y="92" width="168" height="150" rx="16" fill="#0f0f18" stroke="#ffffff" stroke-opacity=".07"/>
+      <rect x="609.0" y="92" width="168" height="150" rx="16" fill="url(#tileglow)" fill-opacity="1" style="color:#3178C6"/>
+      <rect x="633.0" y="92" width="120" height="2" rx="1" fill="#6ea8ff"/>
+      <rect x="633.0" y="92" width="120" height="10" fill="#6ea8ff" opacity=".35" filter="url(#soft)"/>
+      <circle cx="693.0" cy="150" r="34" fill="#3178C6" fill-opacity=".14" stroke="#6ea8ff" stroke-opacity=".35"/>
+      <text x="693.0" y="161.9" text-anchor="middle" class="mono" font-weight="800" font-size="34" fill="#6ea8ff">TS</text>
+      <text x="693.0" y="210" text-anchor="middle" class="sans" font-weight="600" font-size="15" fill="#e2e8f0">TypeScript</text>
+      <text x="693.0" y="229" text-anchor="middle" class="mono" font-size="10" letter-spacing="1.5" fill="#22d3ee" fill-opacity=".85">FRONT</text>
+    </g>
+    <g class="pop" style="animation-delay:0.53s">
+      <rect x="795.0" y="92" width="168" height="150" rx="16" fill="#0f0f18" stroke="#ffffff" stroke-opacity=".07"/>
+      <rect x="795.0" y="92" width="168" height="150" rx="16" fill="url(#tileglow)" fill-opacity="1" style="color:#61DAFB"/>
+      <rect x="819.0" y="92" width="120" height="2" rx="1" fill="#61dafb"/>
+      <rect x="819.0" y="92" width="120" height="10" fill="#61dafb" opacity=".35" filter="url(#soft)"/>
+      <circle cx="879.0" cy="150" r="34" fill="#61DAFB" fill-opacity=".14" stroke="#61dafb" stroke-opacity=".35"/>
+      <text x="879.0" y="159.8" text-anchor="middle" class="mono" font-weight="800" font-size="28" fill="#61dafb">TSX</text>
+      <text x="879.0" y="210" text-anchor="middle" class="sans" font-weight="600" font-size="15" fill="#e2e8f0">TSX · React</text>
+      <text x="879.0" y="229" text-anchor="middle" class="mono" font-size="10" letter-spacing="1.5" fill="#22d3ee" fill-opacity=".85">FRONT</text>
+    </g>
+    <g class="pop" style="animation-delay:0.60s">
+      <rect x="981.0" y="92" width="168" height="150" rx="16" fill="#0f0f18" stroke="#ffffff" stroke-opacity=".07"/>
+      <rect x="981.0" y="92" width="168" height="150" rx="16" fill="url(#tileglow)" fill-opacity="1" style="color:#2C2D72"/>
+      <rect x="1005.0" y="92" width="120" height="2" rx="1" fill="#8f90f5"/>
+      <rect x="1005.0" y="92" width="120" height="10" fill="#8f90f5" opacity=".35" filter="url(#soft)"/>
+      <circle cx="1065.0" cy="150" r="34" fill="#2C2D72" fill-opacity=".14" stroke="#8f90f5" stroke-opacity=".35"/>
+      <text x="1065.0" y="159.8" text-anchor="middle" class="mono" font-weight="800" font-size="28" fill="#8f90f5">Lua</text>
+      <text x="1065.0" y="210" text-anchor="middle" class="sans" font-weight="600" font-size="15" fill="#e2e8f0">Lua</text>
+      <text x="1065.0" y="229" text-anchor="middle" class="mono" font-size="10" letter-spacing="1.5" fill="#fbbf24" fill-opacity=".85">SCRIPT</text>
+    </g>
+    <g class="pop" style="animation-delay:0.67s">
+      <rect x="144.0" y="260" width="168" height="150" rx="16" fill="#0f0f18" stroke="#ffffff" stroke-opacity=".07"/>
+      <rect x="144.0" y="260" width="168" height="150" rx="16" fill="url(#tileglow)" fill-opacity="1" style="color:#3776AB"/>
+      <rect x="168.0" y="260" width="120" height="2" rx="1" fill="#ffd43b"/>
+      <rect x="168.0" y="260" width="120" height="10" fill="#ffd43b" opacity=".35" filter="url(#soft)"/>
+      <circle cx="228.0" cy="318" r="34" fill="#3776AB" fill-opacity=".14" stroke="#ffd43b" stroke-opacity=".35"/>
+      <text x="228.0" y="329.9" text-anchor="middle" class="mono" font-weight="800" font-size="34" fill="#ffd43b">Py</text>
+      <text x="228.0" y="378" text-anchor="middle" class="sans" font-weight="600" font-size="15" fill="#e2e8f0">Python</text>
+      <text x="228.0" y="397" text-anchor="middle" class="mono" font-size="10" letter-spacing="1.5" fill="#a78bfa" fill-opacity=".85">BACK</text>
+    </g>
+    <g class="pop" style="animation-delay:0.74s">
+      <rect x="330.0" y="260" width="168" height="150" rx="16" fill="#0f0f18" stroke="#ffffff" stroke-opacity=".07"/>
+      <rect x="330.0" y="260" width="168" height="150" rx="16" fill="url(#tileglow)" fill-opacity="1" style="color:#777BB4"/>
+      <rect x="354.0" y="260" width="120" height="2" rx="1" fill="#a9acec"/>
+      <rect x="354.0" y="260" width="120" height="10" fill="#a9acec" opacity=".35" filter="url(#soft)"/>
+      <circle cx="414.0" cy="318" r="34" fill="#777BB4" fill-opacity=".14" stroke="#a9acec" stroke-opacity=".35"/>
+      <text x="414.0" y="327.8" text-anchor="middle" class="mono" font-weight="800" font-size="28" fill="#a9acec">php</text>
+      <text x="414.0" y="378" text-anchor="middle" class="sans" font-weight="600" font-size="15" fill="#e2e8f0">PHP</text>
+      <text x="414.0" y="397" text-anchor="middle" class="mono" font-size="10" letter-spacing="1.5" fill="#a78bfa" fill-opacity=".85">BACK</text>
+    </g>
+    <g class="pop" style="animation-delay:0.81s">
+      <rect x="516.0" y="260" width="168" height="150" rx="16" fill="#0f0f18" stroke="#ffffff" stroke-opacity=".07"/>
+      <rect x="516.0" y="260" width="168" height="150" rx="16" fill="url(#tileglow)" fill-opacity="1" style="color:#512BD4"/>
+      <rect x="540.0" y="260" width="120" height="2" rx="1" fill="#a78bfa"/>
+      <rect x="540.0" y="260" width="120" height="10" fill="#a78bfa" opacity=".35" filter="url(#soft)"/>
+      <circle cx="600.0" cy="318" r="34" fill="#512BD4" fill-opacity=".14" stroke="#a78bfa" stroke-opacity=".35"/>
+      <text x="600.0" y="326.4" text-anchor="middle" class="mono" font-weight="800" font-size="24" fill="#a78bfa">.NET</text>
+      <text x="600.0" y="378" text-anchor="middle" class="sans" font-weight="600" font-size="15" fill="#e2e8f0">ASP.NET</text>
+      <text x="600.0" y="397" text-anchor="middle" class="mono" font-size="10" letter-spacing="1.5" fill="#a78bfa" fill-opacity=".85">BACK</text>
+    </g>
+    <g class="pop" style="animation-delay:0.88s">
+      <rect x="702.0" y="260" width="168" height="150" rx="16" fill="#0f0f18" stroke="#ffffff" stroke-opacity=".07"/>
+      <rect x="702.0" y="260" width="168" height="150" rx="16" fill="url(#tileglow)" fill-opacity="1" style="color:#005C84"/>
+      <rect x="726.0" y="260" width="120" height="2" rx="1" fill="#4fb3e0"/>
+      <rect x="726.0" y="260" width="120" height="10" fill="#4fb3e0" opacity=".35" filter="url(#soft)"/>
+      <circle cx="786.0" cy="318" r="34" fill="#005C84" fill-opacity=".14" stroke="#4fb3e0" stroke-opacity=".35"/>
+      <text x="786.0" y="329.9" text-anchor="middle" class="mono" font-weight="800" font-size="34" fill="#4fb3e0">My</text>
+      <text x="786.0" y="378" text-anchor="middle" class="sans" font-weight="600" font-size="15" fill="#e2e8f0">MySQL</text>
+      <text x="786.0" y="397" text-anchor="middle" class="mono" font-size="10" letter-spacing="1.5" fill="#f472b6" fill-opacity=".85">DATA</text>
+    </g>
+    <g class="pop" style="animation-delay:0.95s">
+      <rect x="888.0" y="260" width="168" height="150" rx="16" fill="#0f0f18" stroke="#ffffff" stroke-opacity=".07"/>
+      <rect x="888.0" y="260" width="168" height="150" rx="16" fill="url(#tileglow)" fill-opacity="1" style="color:#336791"/>
+      <rect x="912.0" y="260" width="120" height="2" rx="1" fill="#7fb0e6"/>
+      <rect x="912.0" y="260" width="120" height="10" fill="#7fb0e6" opacity=".35" filter="url(#soft)"/>
+      <circle cx="972.0" cy="318" r="34" fill="#336791" fill-opacity=".14" stroke="#7fb0e6" stroke-opacity=".35"/>
+      <text x="972.0" y="329.9" text-anchor="middle" class="mono" font-weight="800" font-size="34" fill="#7fb0e6">Pg</text>
+      <text x="972.0" y="378" text-anchor="middle" class="sans" font-weight="600" font-size="15" fill="#e2e8f0">PostgreSQL</text>
+      <text x="972.0" y="397" text-anchor="middle" class="mono" font-size="10" letter-spacing="1.5" fill="#f472b6" fill-opacity=".85">DATA</text>
+    </g>
+    <g mask="url(#tilemask)">
+      <g transform="skewX(-20)"><rect class="shine" x="0" y="0" width="420" height="454" fill="url(#shinegrad)"/></g>
+    </g>
+  </g>
+  <rect x=".75" y=".75" width="1198.5" height="452.5" rx="21.5" stroke="url(#edge)" stroke-width="1.5"/>
+</svg>
