@@ -25,7 +25,7 @@
 <rect width="1200" height="480" fill="url(#glow)"/>
 <text x="40" y="54" class="mono" font-size="20" fill="#e2e8f0"><tspan fill="#64748b">//</tspan> stats<tspan fill="#a78bfa">.live</tspan><tspan fill="#94a3b8">()</tspan></text>
 <circle class="ping" cx="900" cy="48" r="4" fill="#34d399"/><circle cx="900" cy="48" r="4" fill="#34d399"/>
-<text x="1160" y="52" text-anchor="end" class="mono" font-size="12" fill="#64748b">auto-généré · 16/12/2026 00:29 UTC</text>
+<text x="1160" y="52" text-anchor="end" class="mono" font-size="12" fill="#64748b">auto-généré · 16/12/2026 15:27 UTC</text>
 <g class="up" style="animation-delay:0.15s">
   <rect x="40" y="86" width="262" height="100" rx="14" fill="#0f0f18" stroke="#fff" stroke-opacity=".07"/>
   <rect x="40" y="108" width="3" height="56" rx="1.5" fill="#a78bfa"/>
